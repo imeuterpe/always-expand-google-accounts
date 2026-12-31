@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Automatically expand your Google account list in one click. A lightweight, independent Chrome extension.">
+<title>Always Expand Google Accounts — One click. All your accounts.</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/main.js" defer></script>
+</head>
+<body>
+<header class="shell masthead">
+<a class="brand" href="./" aria-label="Always Expand Google Accounts">
+<img src="assets/logo.svg" alt="" width="44" height="44">
+<span>Always Expand <span class="brand-sub">Google Accounts</span></span>
+</a>
+<nav aria-label="Navigation">
+<a href="#demo" data-en="Demo" data-fr="Démo">Demo</a>
+<a href="privacy.html" data-en="Privacy" data-fr="Confidentialité">Privacy</a>
+<div class="language" aria-label="Language"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="fr" aria-pressed="false">FR</button></div>
+</nav>
+</header>
+<main class="shell">
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow"><span class="statusdot"></span><span data-en="An independent Chrome extension" data-fr="Une extension Chrome indépendante">An independent Chrome extension</span></div>
+<h1><span data-en="One click." data-fr="Un clic.">One click.</span><br><span class="accent" data-en="All your accounts." data-fr="Tous tes comptes.">All your accounts.</span></h1>
+<p class="intro" data-en="Switch between your Google accounts without the extra click. Open the account menu and see your account list automatically." data-fr="Change de compte Google sans clic supplémentaire. Ouvre le menu des comptes : la liste se déplie automatiquement.">Switch between your Google accounts without the extra click. Open the account menu and see your account list automatically.</p>
+<div class="hero-actions">
+<!-- Replace this disabled button with a link to the verified Chrome Web Store listing when published. -->
+<button class="store-button" type="button" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span><small data-en="Chrome Web Store" data-fr="Chrome Web Store">Chrome Web Store</small><strong data-en="Coming soon" data-fr="Bientôt disponible">Coming soon</strong></span></button>
+<a class="secondary-button" href="#demo" data-en="Try the demo ↓" data-fr="Essayer la démo ↓">Try the demo ↓</a>
+</div>
+<p class="trust" data-en="Free at launch · No ads · No tracking" data-fr="Gratuit au lancement · Sans publicité · Sans suivi">Free at launch · No ads · No tracking</p>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="visual-card">
+<div class="visual-title"><div class="visual-icon"><img src="assets/logo.svg" alt=""></div><div><strong data-en="Your accounts" data-fr="Tes comptes">Your accounts</strong><small data-en="All in one place" data-fr="Au même endroit">All in one place</small></div><span class="tick">✓</span></div>
+<div class="account-row"><div class="avatar blue">A</div><div><strong>Alex Martin</strong><small data-en="Personal account" data-fr="Compte personnel">Personal account</small></div><span class="current" data-en="Current" data-fr="Actuel">Current</span></div>
+<div class="account-row"><div class="avatar green">A</div><div><strong>Alex — Work</strong><small data-en="Work account" data-fr="Compte professionnel">Work account</small></div></div>
+<div class="account-row"><div class="avatar gold">S</div><div><strong>Studio</strong><small data-en="Other account" data-fr="Autre compte">Other account</small></div></div>
+<div class="visual-caption"><span class="statusdot"></span><span data-en="Automatically expanded" data-fr="Déplié automatiquement">Automatically expanded</span></div>
+</div>
+<div class="float-label"><span class="spark">✳</span><strong data-en="One less click." data-fr="Un clic en moins.">One less click.</strong></div>
+</div>
+</section>
+<section class="demo-section" id="demo">
+<div class="section-head"><div><h2 data-en="See the difference." data-fr="Vois la différence.">See the difference.</h2><p data-en="Click each profile icon to try the two experiences." data-fr="Clique sur chaque avatar pour comparer les deux expériences.">Click each profile icon to try the two experiences.</p></div><button type="button" class="reset-button" id="reset" data-en="↻ Reset demo" data-fr="↻ Réinitialiser">↻ Reset demo</button></div>
+<div class="demo-grid">
+<article class="demo-panel" data-mode="before">
+<div class="panel-top"><span class="tag neutral" data-en="Without the extension" data-fr="Sans l’extension">Without the extension</span><span class="click-indicator"><strong data-count>0</strong> <span data-en="clicks" data-fr="clics">clicks</span></span></div>
+<div class="demo-window">
+<div class="window-head"><span class="window-dots"><i></i><i></i><i></i></span><span data-en="Account menu" data-fr="Menu des comptes">Account menu</span><button type="button" class="profile-button avatar blue" data-profile aria-expanded="false" aria-controls="before-menu" aria-label="Open account menu">A</button></div>
+<div class="window-content"><div class="placeholder" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="demo-menu" id="before-menu" hidden><div class="account-row"><div class="avatar blue">A</div><div><strong>Alex Martin</strong><small data-en="Personal account" data-fr="Compte personnel">Personal account</small></div></div><button type="button" class="expand-button" data-expand aria-expanded="false" aria-controls="before-list"><span data-en="Show other accounts" data-fr="Afficher les autres comptes">Show other accounts</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="other-accounts" id="before-list" hidden><div class="account-row"><div class="avatar green">A</div><strong>Alex — Work</strong></div><div class="account-row"><div class="avatar gold">S</div><strong>Studio</strong></div></div></div>
+</div></div>
+<p class="panel-foot"><strong data-en="2 clicks" data-fr="2 clics">2 clicks</strong><span data-en="Open the menu, then expand the list." data-fr="Ouvre le menu, puis déplie la liste.">Open the menu, then expand the list.</span></p>
+</article>
+<article class="demo-panel after" data-mode="after">
+<div class="panel-top"><span class="tag positive" data-en="With the extension" data-fr="Avec l’extension">With the extension</span><span class="click-indicator"><strong data-count>0</strong> <span data-en="clicks" data-fr="clics">clicks</span></span></div>
+<div class="demo-window">
+<div class="window-head"><span class="window-dots"><i></i><i></i><i></i></span><span data-en="Account menu" data-fr="Menu des comptes">Account menu</span><button type="button" class="profile-button avatar blue" data-profile aria-expanded="false" aria-controls="after-menu" aria-label="Open account menu">A</button></div>
+<div class="window-content"><div class="placeholder" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="demo-menu" id="after-menu" hidden><div class="account-row"><div class="avatar blue">A</div><div><strong>Alex Martin</strong><small data-en="Personal account" data-fr="Compte personnel">Personal account</small></div></div><div class="other-accounts" id="after-list"><div class="account-row"><div class="avatar green">A</div><strong>Alex — Work</strong></div><div class="account-row"><div class="avatar gold">S</div><strong>Studio</strong></div></div><div class="visual-caption"><span class="statusdot"></span><span data-en="Automatically expanded" data-fr="Déplié automatiquement">Automatically expanded</span></div></div>
+</div></div>
+<p class="panel-foot"><strong data-en="1 click" data-fr="1 clic">1 click</strong><span data-en="Open the menu. Everything is visible." data-fr="Ouvre le menu. Tout est déjà visible.">Open the menu. Everything is visible.</span></p>
+</article>
+</div>
+<p class="fineprint" data-en="Illustrative demo with fictional accounts. This is not a live Google interface." data-fr="Démo illustrative avec des comptes fictifs. Il ne s’agit pas de l’interface Google réelle.">Illustrative demo with fictional accounts. This is not a live Google interface.</p>
+</section>
+<section class="compatibility">
+<h2 data-en="Works where you work." data-fr="Tes services Google, simplifiés.">Works where you work.</h2>
+<p data-en="Tested on these Google services. The account menu has been verified in French and English." data-fr="Services Google testés ; fonctionnement du menu validé en français et en anglais.">Tested on these Google services. The account menu has been verified in French and English.</p>
+<div class="service-list">
+<span><i class="service-dot red"></i>Gmail</span><span><i class="service-dot green-dot"></i>Google Drive</span><span><i class="service-dot blue-dot"></i>Google Calendar</span><span><i class="service-dot blue-dot"></i>Google Docs</span><span><i class="service-dot yellow"></i>Google Photos</span><span><i class="service-dot red"></i>Google Search</span>
+</div>
+<p class="fineprint" data-en="YouTube is not supported. Compatibility may change if Google updates its menus." data-fr="YouTube n’est pas pris en charge. La compatibilité peut évoluer si Google modifie ses menus.">YouTube is not supported. Compatibility may change if Google updates its menus.</p>
+</section>
+<section class="benefits">
+<div><span class="benefit-icon">↗</span><h3 data-en="No setup" data-fr="Aucun réglage">No setup</h3><p data-en="Install it and keep using your usual account menu." data-fr="Installe l’extension et continue d’utiliser ton menu habituel.">Install it and keep using your usual account menu.</p></div>
+<div><span class="benefit-icon">◇</span><h3 data-en="Lightweight" data-fr="Légère">Lightweight</h3><p data-en="A single purpose: expand the account list." data-fr="Une seule fonction : déplier la liste des comptes.">A single purpose: expand the account list.</p></div>
+<div><span class="benefit-icon">✓</span><h3 data-en="Private by design" data-fr="Confidentialité intégrée">Private by design</h3><p data-en="No data collection, no analytics and no external server." data-fr="Aucune collecte de données, aucune analyse d’audience, aucun serveur externe.">No data collection, no analytics and no external server.</p></div>
+</section>
+</main>
+<footer class="shell footer"><div><strong>Always Expand Google Accounts</strong><p data-en="Independent project. Not affiliated with or endorsed by Google." data-fr="Projet indépendant, non affilié à Google et non approuvé par Google.">Independent project. Not affiliated with or endorsed by Google.</p></div><div class="footer-links"><a href="privacy.html" data-en="Privacy policy" data-fr="Confidentialité">Privacy policy</a><a href="https://github.com/imeuterpe/always-expand-google-accounts/issues" data-en="Support" data-fr="Assistance">Support</a></div></footer>
+</body></html>
